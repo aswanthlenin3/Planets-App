@@ -1,0 +1,11 @@
+/* Write your CSS here */
+.planets-app-container {
+  display: flex;
+  color: #05acff;
+  flex-direction: column;
+  text-align: center;
+  justify-content: flex-start;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/planets-app/planets-bg-img.png');
+  min-height: 186vh;
+  padding: 46px;
+}
